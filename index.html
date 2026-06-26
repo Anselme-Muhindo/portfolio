@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Okapi Dev</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+      <div class="logo">Okapi<span>Dev</span></div>
+
+      <div class="nav-links">
+        <a data-slide="0">Accueil</a>
+        <a data-slide="1">Skills</a>
+        <a data-slide="2">Projets</a>
+        <a data-slide="3">Contact</a>
+      </div>
+    </nav>
+
+    <!-- INDICATEURS -->
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <main class="slides">
+      <!-- ================= HERO ================= -->
+
+      <section class="slide active hero">
+        <div class="hero-content reveal">
+          <h1>
+            Créateur d'expériences
+            <span>Digitales</span>
+          </h1>
+
+          <p>
+            Développeur Front-End spécialisé dans la création d'interfaces
+            modernes, fluides et performantes.
+          </p>
+
+          <button class="magnetic">Découvrir mes projets</button>
+        </div>
+
+        <div class="orb"></div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+
+      <section class="slide about">
+        <div class="about-text reveal">
+          <h2>À propos</h2>
+
+          <p>
+            Je transforme les idées en interfaces web élégantes grâce aux
+            technologies modernes.
+          </p>
+
+          <div class="skills">
+            <div class="skill">
+              HTML / CSS
+              <div>
+                <span style="width: 95%"></span>
+              </div>
+            </div>
+
+            <div class="skill">
+              JavaScript
+              <div>
+                <span style="width: 90%"></span>
+              </div>
+            </div>
+
+            <div class="skill">
+              UI / UX Design
+              <div>
+                <span style="width: 85%"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards reveal">
+          <div class="card">
+            <h3>Responsive</h3>
+            <p>Adapté à tous les écrans</p>
+          </div>
+
+          <div class="card">
+            <h3>Performance</h3>
+            <p>Code rapide et optimisé</p>
+          </div>
+
+          <div class="card">
+            <h3>Creative</h3>
+            <p>Design unique</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+
+      <section class="slide projects">
+        <h2 class="reveal">Mes projets</h2>
+
+        <div class="project-grid">
+          <div class="project reveal">
+            <img src="https://picsum.photos/600/400?1" />
+
+            <div>
+              <h3>Application Web</h3>
+              <p>Dashboard moderne</p>
+            </div>
+          </div>
+
+          <div class="project reveal">
+            <img src="https://picsum.photos/600/400?2" />
+
+            <div>
+              <h3>E-commerce</h3>
+              <p>Boutique digitale</p>
+            </div>
+          </div>
+
+          <div class="project reveal">
+            <img src="https://picsum.photos/600/400?3" />
+
+            <div>
+              <h3>Portfolio</h3>
+              <p>Interface interactive</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+
+      <section class="slide contact">
+        <div class="contact-box reveal">
+          <h2>Contact</h2>
+
+          <form>
+            <div class="input">
+              <input required />
+
+              <label> Nom </label>
+            </div>
+
+            <div class="input">
+              <input required />
+
+              <label> Email </label>
+            </div>
+
+            <div class="input">
+              <textarea required></textarea>
+
+              <label> Message </label>
+            </div>
+
+            <button>Envoyer</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
